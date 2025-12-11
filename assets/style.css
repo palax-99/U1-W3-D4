@@ -1,0 +1,30 @@
+body {
+  font-family: Arial;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+input {
+  padding: 5px;
+}
+
+button {
+  padding: 5px;
+}
+
+ul {
+  margin-top: 20px;
+  padding-left: 10px;
+}
+
+li {
+  margin: 5px 0;
+}
+
+.completato {
+  text-decoration: line-through;
+  color: gray;
+}
